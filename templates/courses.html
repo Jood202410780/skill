@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta
+
+        name="viewport"
+
+        content="width=device-width, initial-scale=1.0"
+>
+<title>Courses - Skill Utilization</title>
+<link
+
+        rel="stylesheet"
+
+        href="/static/css/style.css"
+>
+<link
+
+        rel="stylesheet"
+
+        href="/static/css/courses.css"
+>
+</head>
+<body>
+<header>
+<h2>Skill Utilization</h2>
+<nav>
+<a href="/profile_page">
+
+            Profile
+</a>
+<a href="/skills_page">
+
+            Skills
+</a>
+<a href="/courses_page">
+
+            Courses
+</a>
+<button id="logoutBtn">
+
+            Logout
+</button>
+</nav>
+</header>
+
+<main class="container">
+<section class="course-hero">
+<h1>Discover Courses</h1>
+<p>
+
+            Find courses that match your skills
+
+            and interests.
+</p>
+<input
+
+            type="text"
+
+            id="searchInput"
+
+            placeholder="Search courses..."
+>
+</section>
+
+<!-- Filters -->
+<section class="course-filters">
+<select id="skillFilter">
+<option value="">
+
+                All Skills
+</option>
+</select>
+
+<select id="instructorFilter">
+<option value="">
+
+                All Instructors
+</option>
+</select>
+
+<select id="sortFilter">
+<option value="title">
+
+                Sort by Title
+</option>
+<option value="relevance">
+
+                Sort by Relevance
+</option>
+</select>
+
+<button id="searchBtn">
+
+            Search
+</button>
+</section>
+
+<!-- Courses -->
+<section>
+<div id="coursesContainer">
+<p>
+
+                Loading courses...
+</p>
+</div>
+</section>
+
+<!-- Pagination -->
+<section
+
+        id="pagination"
+
+        class="pagination"
+>
+</section>
+</main>
+<section class="recommendations">
+<h2>Recommended For You</h2>
+<div id="recommendationsContainer">
+<p>Loading recommendations...</p>
+</div>
+</section>
+<script src="/static/js/courses.js"></script>
+</body>
+</html>
+ 

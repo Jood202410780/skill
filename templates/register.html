@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - Skill Utilization</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="stylesheet" href="/static/css/auth.css">
+</head>
+<body>
+<div class="auth-container">
+<div class="auth-card">
+<h1>Create Account</h1>
+<form id="registerForm">
+<input
+               type="text"
+               id="username"
+               placeholder="Username"
+               required
+>
+<input
+               type="email"
+               id="email"
+               placeholder="Email"
+               required
+>
+<input
+               type="password"
+               id="password"
+               placeholder="Password"
+               required
+>
+<input
+               type="password"
+               id="confirmPassword"
+               placeholder="Confirm Password"
+               required
+>
+<input
+               type="text"
+               id="phone"
+               placeholder="Phone"
+>
+<input
+               type="number"
+               id="age"
+               placeholder="Age"
+>
+<input
+               type="text"
+               id="major"
+               placeholder="Major"
+>
+<button type="submit">
+               Register
+</button>
+</form>
+<p>
+           Already have an account?
+<a href="/login_page">Login</a>
+</p>
+<p id="message"></p>
+</div>
+</div>
+<script src="/static/js/auth.js"></script>
+</body>
+</html>
